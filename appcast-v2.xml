@@ -5,6 +5,18 @@
     <link>https://raw.githubusercontent.com/cagriy/herdr-notch-releases/main/appcast-v2.xml</link>
     <description>Herdr Notch 2.x updates</description>
     <item>
+      <title>Herdr Notch 2.1.0</title>
+      <sparkle:version>2.1.0</sparkle:version>
+      <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Run progress on agent rows.&lt;/strong&gt; A &lt;code&gt;/feature-implement&lt;/code&gt; run draws a time ring round its row's dot and a &lt;code&gt;done/total · time left&lt;/code&gt; summary. Resting the pointer on the row opens a card with every stage, running command and earlier run; a finished run's outcome stays there until the row is seen.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Stall alerts.&lt;/strong&gt; A run whose agent is working but whose progress file has gone quiet, or whose tracked command overruns, opens the panel like an agent waiting for input.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Settings window&lt;/strong&gt; (right-click › Settings…): Launch at login, where the run card opens (beside the panel or under the footer), stall alerts and their sensitivity.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Remote progress.&lt;/strong&gt; Rows on another Mac show its runs when both Macs run this version.&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Launch at Login moved&lt;/strong&gt; from the right-click menu to Settings.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The notch canvas is 1280 pt wide&lt;/strong&gt; (was 640), to fit the card beside the panel.&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Sat, 28 Nov 2026 07:13:44 +0000</pubDate>
+      <enclosure url="https://github.com/cagriy/herdr-notch-releases/releases/download/v2.1.0/HerdrNotch-2.1.0.dmg" sparkle:edSignature="fF2N1ShmoaJZ+GfoofShZ2pc4VpEjntqTjxyrCBPQXHaGNcmwNDxDeV4pPjCiZ80X41NI2E8YFPd/plxgHmTDg==" length="6187181" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Herdr Notch 2.0.3</title>
       <sparkle:version>2.0.3</sparkle:version>
       <sparkle:shortVersionString>2.0.3</sparkle:shortVersionString>
