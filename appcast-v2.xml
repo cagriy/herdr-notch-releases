@@ -5,6 +5,18 @@
     <link>https://raw.githubusercontent.com/cagriy/herdr-notch-releases/main/appcast-v2.xml</link>
     <description>Herdr Notch 2.x updates</description>
     <item>
+      <title>Herdr Notch 2.2.0</title>
+      <sparkle:version>2.2.0</sparkle:version>
+      <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Step runs and bug runs.&lt;/strong&gt; &lt;code&gt;/feature-storm&lt;/code&gt;, &lt;code&gt;/feature-design&lt;/code&gt;, &lt;code&gt;/feature-plan&lt;/code&gt; and &lt;code&gt;/bug-fix&lt;/code&gt; runs, and runs on bugs, get the ring, card, outcome and stall alerts of a &lt;code&gt;/feature-implement&lt;/code&gt; run. Their card lists each step, skipped steps and loop backs.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Skill glyph per row&lt;/strong&gt;: bolt, pencil, list, hammer or beetle for the row's run. The card names the skill too, for earlier runs as well.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Slow-step alert.&lt;/strong&gt; A step whose agent works far past the step's expected time, with nothing written, reads &lt;code&gt;slow step&lt;/code&gt; in amber and opens the panel.&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Runs come from dev-skills' single &lt;code&gt;progress.json&lt;/code&gt;&lt;/strong&gt; per Claude profile. Needs dev-skills 0.4.1 or later; 0.4.0's per-feature files are no longer read.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Count and time left move into the status cell&lt;/strong&gt; of a working row; the summary column is gone.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Runs are shared only between Macs on 2.2.&lt;/strong&gt; A 2.1 Mac and a 2.2 Mac still share rows, bars and usage.&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Sat, 28 Nov 2026 16:27:24 +0000</pubDate>
+      <enclosure url="https://github.com/cagriy/herdr-notch-releases/releases/download/v2.2.0/HerdrNotch-2.2.0.dmg" sparkle:edSignature="b+VUIZ5+8py15DWDaKt4SYWoMdH4FSwIi89MGdYde/Mi8irw+FeoLuk4MKC0h+UJXJkPMmyW5Yhh1nWt+F/5DQ==" length="6300355" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Herdr Notch 2.1.0</title>
       <sparkle:version>2.1.0</sparkle:version>
       <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
