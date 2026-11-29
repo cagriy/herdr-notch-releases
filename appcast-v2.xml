@@ -5,6 +5,20 @@
     <link>https://raw.githubusercontent.com/cagriy/herdr-notch-releases/main/appcast-v2.xml</link>
     <description>Herdr Notch 2.x updates</description>
     <item>
+      <title>Herdr Notch 2.3.0</title>
+      <sparkle:version>2.3.0</sparkle:version>
+      <sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;An &lt;code&gt;S&lt;/code&gt; or &lt;code&gt;M&lt;/code&gt; tile on each stage that ran&lt;/strong&gt;: subagent or main, where &lt;code&gt;sub&lt;/code&gt; / &lt;code&gt;main&lt;/code&gt; stood.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Dependency rail.&lt;/strong&gt; An amber rail ties blocked stages to the stage they wait on. Needs a dev-skills version that writes &lt;code&gt;after&lt;/code&gt;.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;RUN ORDER diagram&lt;/strong&gt; on the card of a run with parallel batches: its serial and parallel order as numbered ranges.&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;The stages line drops &lt;code&gt;this run&lt;/code&gt;.&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The card no longer shows the strategy line.&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;A tall side card no longer freezes the panel.&lt;/strong&gt; The card closes when the pointer leaves its row, and another run's row opens that run's card.&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Sun, 29 Nov 2026 20:15:57 +0000</pubDate>
+      <enclosure url="https://github.com/cagriy/herdr-notch-releases/releases/download/v2.3.0/HerdrNotch-2.3.0.dmg" sparkle:edSignature="DWyd34f2MAmYzjDoRbZlzD9/OpMjWlMKSApxU6pti9zv6uVzWZnno1VLi448ms/fIKiXjTWef0vD7fjV2ZTbCw==" length="6392120" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Herdr Notch 2.2.0</title>
       <sparkle:version>2.2.0</sparkle:version>
       <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
